@@ -1,0 +1,40 @@
+/* General box style */
+div {
+    padding: 10px 15px;
+    background: lightblue;
+    border: 1px solid navy;
+    font-weight: bold;
+    position: absolute; /* Needed for positioning */
+}
+
+/* Top left */
+.top-left {
+    top: 10%;
+    left: 10%;
+}
+
+/* Top right */
+.top-right {
+    top: 10%;
+    right: 10%;
+}
+
+/* Bottom left */
+.bottom-left {
+    bottom: 10%;
+    left: 10%;
+}
+
+/* Bottom right */
+.bottom-right {
+    bottom: 10%;
+    right: 10%;
+}
+
+/* Center */
+.center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: lightgreen;
+}
